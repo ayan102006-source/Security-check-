@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>⚠️ Security Alert</title>
+<style>
+    body {
+        background: black;
+        color: #00ff00;
+        font-family: monospace;
+        padding: 20px;
+    }
+    .red { color: red; }
+    .yellow { color: yellow; }
+    .blink {
+        animation: blink 1s infinite;
+    }
+    @keyframes blink {
+        50% { opacity: 0; }
+    }
+</style>
+</head>
+<body>
+
+<h2 class="red blink">⚠️ CRITICAL SECURITY BREACH DETECTED ⚠️</h2>
+<p id="output"></p>
+
+<script>
+const lines = [
+  "Initializing system scan...",
+  "Accessing device kernel...",
+  "Bypassing security protocols...",
+  "Scanning internal storage (/storage/emulated/0)...",
+  "Reading WhatsApp databases...",
+  "Reading gallery folders...",
+  "Malware signature detected: Trojan.Android.Agent",
+  "Attempting containment...",
+  "❌ FAILED",
+  "Establishing remote shell connection...",
+  "External access granted ✔",
+  "IP address logged ✔",
+  "Device model identified ✔",
+  "Camera access overridden ✔",
+  "Microphone access enabled ✔",
+  "Location services active ✔",
+  "Uploading sensitive data...",
+  "█████████▒▒▒▒▒▒▒▒▒ 55%",
+  "████████████▒▒▒▒▒▒ 72%",
+  "████████████████▒▒ 91%",
+  "██████████████████ 100%",
+  "",
+  "⚠️ SYSTEM CONTROL TRANSFERRED ⚠️",
+  "",
+  "Your phone is fully hacked by someone."
+];
+
+let i = 0;
+function typeLine() {
+  if (i < lines.length) {
+    document.getElementById("output").innerHTML += lines[i] + "<br>";
+    i++;
+    setTimeout(typeLine, 700);
+  }
+}
+typeLine();
+</script>
+
+</body>
+</html>
